@@ -458,6 +458,10 @@
             <a href="https://github.com/rstockm/Metroviz" class="site-footer-link" rel="noopener noreferrer" target="_blank" :title="$store.i18n.t('footer.githubTitle')">GitHub</a>
             <span class="site-footer-sep hide-mobile" aria-hidden="true">·</span>
             <a href="LICENSE" class="site-footer-link hide-mobile" :title="$store.i18n.t('footer.licenseTitle')" x-text="$store.i18n.t('footer.license')"></a>
+            <span class="site-footer-sep" aria-hidden="true">·</span>
+            <a href="https://rstockm.github.io/impressum/" class="site-footer-link">Impressum</a>
+            <span class="site-footer-sep" aria-hidden="true">·</span>
+            <a href="https://rstockm.github.io/impressum/#datenschutz" class="site-footer-link">Datenschutz</a>
         </p>
     </footer>
     <script src="https://cdn.jsdelivr.net/npm/i18next@23/i18next.min.js"></script>
@@ -478,6 +482,8 @@
   _paq.push(["setDocumentTitle", document.domain + "/" + document.title]);
   _paq.push(["setCookieDomain", "*.rstockm.github.io"]);
   _paq.push(["setDoNotTrack", true]);
+  // Reichweitenmessung ohne Cookies (kein Einwilligungsbanner nötig)
+  _paq.push(["disableCookies"]);
   _paq.push(['trackPageView']);
   _paq.push(['enableLinkTracking']);
   (function() {
