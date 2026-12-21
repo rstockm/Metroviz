@@ -86,6 +86,23 @@ main {
     user-select: none;
 }
 
+.site-footer-legal {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.5rem;
+    white-space: nowrap;
+}
+
+/* Auf schmalen Displays keine einzelnen Trennzeichen umbrechen lassen */
+@media (max-width: 575.98px) {
+    .site-footer-inner {
+        gap: 0.2rem 0.85rem;
+    }
+    .site-footer-inner > .site-footer-sep {
+        display: none;
+    }
+}
+
 #editor-container {
     width: 440px;
     border-right: 1px solid var(--border-color);
